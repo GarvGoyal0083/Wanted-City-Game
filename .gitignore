@@ -1,0 +1,8 @@
+.godot/
+/build/
+*.tmp
+
+# Kept on this PC only, never uploaded
+models/cars/bmw_x4.glb
+models/cars/bmw_x4.glb.import
+models/cars/bmw_x4_*

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://do1s1x1j0r85q"
+path="res://.godot/imported/painted_plaster_wall_diff.jpg-5230db3bbc92c9b54142db559d8c3706.image"
+
+[deps]
+
+source_file="res://textures/painted_plaster_wall_diff.jpg"
+dest_files=["res://.godot/imported/painted_plaster_wall_diff.jpg-5230db3bbc92c9b54142db559d8c3706.image"]
+
+[params]
+

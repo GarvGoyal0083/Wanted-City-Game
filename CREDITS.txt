@@ -1,0 +1,34 @@
+3D models by other people used in Wanted City
+
+"Kawasaki ninja H2r" by Abdullah_Olakh_
+https://sketchfab.com/3d-models/kawasaki-ninja-h2r-a46a010d19084d59b2367301349aa434
+Also uploaded as "Kawasaki-ninja-h2r-super-bike" by Hyp3rDayZz on Sketchfab
+License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: parts split, recoloured and simplified
+
+"Sports Lite" by AbdulRahim (https://sketchfab.com/IshmalAdil)
+https://sketchfab.com/3d-models/sports-lite-e41dae7d6a0945788fa1a47b9bb3563c
+License: CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/) - no commercial use
+Changes: parts joined, resized, some materials changed
+
+
+Textures
+
+Ambient occlusion and roughness maps (textures/*_arm.jpg) from Poly Haven, https://polyhaven.com
+License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Asphalt 02, Bark Platanus, Brushed Concrete, Clay Roof Tiles 02, Concrete Pavement, Concrete Wall 008, Grey Roof Tiles,
+Leafy Grass, Painted Plaster Wall, Red Brick 03, Road Damaged, White Stucco, Yellow Plaster
+Page of each texture: https://polyhaven.com/a/ + the file name without _arm.jpg
+
+Colour, normal and roughness maps (textures/*_diff.jpg, *_nor.jpg, *_rough.jpg) of the same materials are also from Poly Haven, CC0 1.0
+
+
+Street props (models/), from Poly Haven, CC0 1.0
+
+Fire Hydrant by Gonçalo Felício, Metal Trash Can by GurJas Studios, Water Manhole Cover by Raunox,
+Utility Box 01 and Planter Box 01 by James Ray Cock, Painted Wooden Bench by Kirill Sannikov, Trashbag by Benny Weimer
+
+
+Character base (characters/), from Kenney, https://kenney.nl, CC0 1.0
+
+Animated Characters: Protagonists, Animated Characters: Survivors

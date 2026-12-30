@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dcaot0j4xhh2o"
+path="res://.godot/imported/white_stucco_diff.jpg-33d76e305ecfeac9d92ad41bf81699fe.image"
+
+[deps]
+
+source_file="res://textures/white_stucco_diff.jpg"
+dest_files=["res://.godot/imported/white_stucco_diff.jpg-33d76e305ecfeac9d92ad41bf81699fe.image"]
+
+[params]
+
