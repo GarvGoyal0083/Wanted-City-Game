@@ -16,15 +16,21 @@ a day and night cycle, weather and radio stations.
 | ![Beach](docs/screenshots/beach.png) | ![Gameplay](docs/screenshots/gameplay.png) |
 | ![City from above](docs/screenshots/city.png) | |
 
-## Run the game
+## Download and play
+
+1. Download [**WantedCity-Windows.zip**](https://github.com/GarvGoyal0083/Wanted-City-Game/releases/latest/download/WantedCity-Windows.zip) and unzip it.
+2. Double-click `WantedCity.exe`. No installation is needed.
+3. If Windows shows a warning about an unknown publisher, click **More info > Run anyway**.
+
+You need Windows 10 or 11 (64-bit) and a graphics card with Vulkan support.
+If the game is slow, press **F1** in the game to choose a lower graphics preset.
+
+## Run from source
 
 1. Download [Godot 4.8](https://godotengine.org/download) (standard version, not .NET).
 2. Download this project: **Code > Download ZIP**, then unzip it. Or clone it with git.
 3. Open Godot, choose **Import** and pick `project.godot`. The first import takes a few minutes.
 4. Press **F5** in Godot to play.
-
-You need Windows 10 or 11 (64-bit) and a graphics card with Vulkan support.
-If the game is slow, press **F1** in the game to choose a lower graphics preset.
 
 ## Controls
 
