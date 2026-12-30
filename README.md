@@ -4,6 +4,18 @@ A 3D open-world crime game for Windows, made with **Godot 4.8**. Steal cars, do 
 escape the police and fly over Port Verano, a sunny coastal city with five districts, traffic, people,
 a day and night cycle, weather and radio stations.
 
+![Police chase](docs/screenshots/chase.png)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Downtown](docs/screenshots/street.png) | ![Old Town](docs/screenshots/old_town.png) |
+| ![Motorbike](docs/screenshots/bike.png) | ![Sunset](docs/screenshots/sunset.png) |
+| ![Night rain](docs/screenshots/night.png) | ![Plane](docs/screenshots/plane.png) |
+| ![Beach](docs/screenshots/beach.png) | ![Gameplay](docs/screenshots/gameplay.png) |
+| ![City from above](docs/screenshots/city.png) | |
+
 ## Run the game
 
 1. Download [Godot 4.8](https://godotengine.org/download) (standard version, not .NET).
